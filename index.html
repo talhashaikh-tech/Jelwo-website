@@ -10,20 +10,22 @@
     href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css"
     rel="stylesheet"/>
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+      <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
     <header class="top-header">
     <div class="container d-flex justify-content-between align-items-center flex-wrap">
       <div class="left d-flex align-items-center gap-3 top-bar">
-        <a href="/" class="theme-header-logo">
-          <img src="jewelry-4-logo.webp" alt="JELWO Logo" class="jelwo-logo">
-        </a>
+        <img src="jewelry-4-logo.webp" alt="JELWO Logo" class="jelwo-logo">
         <p class="delivery">Free UK standard delivery on all orders.</p>
       </div>
       <div class="right d-flex align-items-center gap-3">
         <div class="search-bar">
-          <input id="search" type="text" placeholder="Search product...">
+          <input type="text" placeholder="Search product...">
           <span class="material-symbols-outlined">search</span>
         </div>
         <div class="icons">
@@ -34,13 +36,12 @@
       </div>
     </div>
   </header>
-  <div class="main-nav">
       <nav class="nav-bar">
-    <div class="container d-flex justify-content-between align-items-center flex-wrap nav-icon">
+    <div class="container d-flex justify-content-between align-items-center flex-wrap">
       <div class="d-flex align-items-center gap-2 contact">
         <span class="material-symbols-outlined">headset_mic</span>
         <p>(220) 123 456 7890</p>
-      
+      </div>
       <ul class="menu d-flex justify-content-center">
         <li><a href="#">Home</a></li>
         <li><a href="#">Shop</a></li>
@@ -48,7 +49,6 @@
         <li><a href="#">Blog</a></li>
         <li><a href="#">Pages</a></li>
       </ul>
-      </div>
       <div class="try-home d-flex align-items-center gap-1">
         <span class="icon">
           <i class="ri-home-heart-line  ">
@@ -58,7 +58,6 @@
       </div>
     </div>
   </nav>
-  </div>
       
     <main>
         <div class="slider">
@@ -200,82 +199,213 @@
 </div>
 
 <div class="shopify-section-template">
-<section class="collection-list">
-  <div class="container">
-    <div class="tab-content tabs">
-      <div class="section-captured">
-        <div class="section-title">
-          <h2>Popular category</h2>
+<section class="slider-container">
+      <div class="container">
+        <div class="section-capture">
+          <div class="section-title">
+            <h2 class="mr-0 fade-in">Popular category</h2>
+          </div>
+        </div>
+        <div class="tab-content tabs">
+          <div class="swiper card-slider">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide">
+                <div class="grid-wrapper">
+                  <div class="cat-block">
+                    <a href="#">
+                      <img src="jewelry-4-cate-1.webp" />
+                      <div class="text-block">
+                        <span class="pro-count fade-in" data-fade-in
+                          >12 + Items</span
+                        >
+                        <h6 class="cat-title mr-0 fade-in" data-fade-in>
+                          Ring
+                        </h6>
+                        <button class="fade-in" data-fade-in>Shop now</button>
+                      </div>
+                    </a>
+                  </div>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="grid-wrapper">
+                  <div class="cat-block">
+                    <a href="#">
+                      <img src="jewelry-4-cate-2.webp" />
+                      <div class="text-block">
+                        <span class="pro-count fade-in" data-fade-in
+                          >12 + Items</span
+                        >
+                        <h6 class="cat-title mr-0 fade-in" data-fade-in>
+                          Ring
+                        </h6>
+                        <button class="fade-in" data-fade-in>Shop now</button>
+                      </div>
+                    </a>
+                  </div>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="grid-wrapper">
+                  <div class="cat-block">
+                    <a href="#">
+                      <img src="jewelry-4-cate-3.webp" />
+                      <div class="text-block">
+                        <span class="pro-count fade-in" data-fade-in
+                          >12 + Items</span
+                        >
+                        <h6 class="cat-title mr-0 fade-in" data-fade-in>
+                          Ring
+                        </h6>
+                        <button class="fade-in" data-fade-in>Shop now</button>
+                      </div>
+                    </a>
+                  </div>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="grid-wrapper">
+                  <div class="cat-block">
+                    <a href="#">
+                      <img src="jewelry-4-cate-4.webp" />
+                      <div class="text-block">
+                        <span class="pro-count fade-in" data-fade-in
+                          >12 + Items</span
+                        >
+                        <h6 class="cat-title mr-0 fade-in" data-fade-in>
+                          Ring
+                        </h6>
+                        <button class="fade-in" data-fade-in>Shop now</button>
+                      </div>
+                    </a>
+                  </div>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="grid-wrapper">
+                  <div class="cat-block">
+                    <a href="#">
+                      <img src="jewelry-4-cate-5.webp" />
+                      <div class="text-block">
+                        <span class="pro-count fade-in" data-fade-in
+                          >12 + Items</span
+                        >
+                        <h6 class="cat-title mr-0 fade-in" data-fade-in>
+                          Ring
+                        </h6>
+                        <button class="fade-in" data-fade-in>Shop now</button>
+                      </div>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
-
-      <div class="swiper-wrapper">
-        <!-- Slide 1 -->
-        <div class="swiper-slide">
-          <div class="grid-wrapper">
-            <div class="cat-block">
-              <a href="#">
-                <img
-                  class="captured-image"
-                  src="jewelry-4-cate-1.webp"
-                  alt="Captured Image"
-                />
-                <div class="text-block">
-                  <span class="pro-count fade-in" data-fade-in>12 + Items</span>
-                  <h6 class="cat-title mr-0 fade-in" data-fade-in>Ring</h6>
-                  <button class="fade-in" data-fade-in>Shop now</button>
-                </div>
-              </a>
-            </div>
-          </div>
-        </div>
-
-        <!-- Slide 2 -->
-        <div class="swiper-slide">
-          <div class="grid-wrapper">
-            <div class="cat-block">
-              <a href="#">
-                <img
-                  class="captured-image"
-                  src="jewelry-4-cate-2.webp"
-                  alt="Captured Image"
-                />
-                <div class="text-block">
-                  <span class="pro-count fade-in" data-fade-in>12 + Items</span>
-                  <h6 class="cat-title mr-0 fade-in" data-fade-in>Earrings</h6>
-                  <button class="fade-in" data-fade-in>Shop now</button>
-                </div>
-              </a>
-            </div>
-          </div>
-        </div>
-
-        <!-- Slide 3 -->
-        <div class="swiper-slide">
-          <div class="grid-wrapper">
-            <div class="cat-block">
-              <a href="#">
-                <img
-                  class="captured-image"
-                  src="jewelry-4-cate-3.webp"
-                  alt="Captured Image"
-                />
-                <div class="text-block">
-                  <span class="pro-count fade-in" data-fade-in>12 + Items</span>
-                  <h6 class="cat-title mr-0 fade-in" data-fade-in>Bracelets</h6>
-                  <button class="fade-in" data-fade-in>Shop now</button>
-                </div>
-              </a>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <span></span>
-    </div>
-  </div>
-</section>
+    </section>
 </div>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script type="text/javascript">
+      var swiper = new Swiper(".card-slider", {
+        slidesPerView: 3,
+        spaceBetween: 30,
+        observer: true,
+        observeParents: true,
+        pagination: {
+          el: ".swiper-pagination",
+          clickable: true,
+        },
+        autoplay: {
+          delay: 5000,
+          disableOnInteraction: false,
+          pauseOnMouseEnter: true,
+        },
+        speed: 1000,
+        breakpoints: {
+          0: {
+            slidesPerView: 1,
+            grid: {
+              rows: 1,
+              fill: "row" | "column",
+            },
+            spaceBetween: 12,
+          },
+          320: {
+            slidesPerView: 1,
+            grid: {
+              rows: 1,
+              fill: "row" | "column",
+            },
+            spaceBetween: 12,
+          },
+          400: {
+            slidesPerView: 2,
+            grid: {
+              rows: 1,
+              fill: "row" | "column",
+            },
+            spaceBetween: 12,
+          },
+          540: {
+            slidesPerView: 2,
+            grid: {
+              rows: 1,
+              fill: "row" | "column",
+            },
+            spaceBetween: 12,
+          },
+          640: {
+            slidesPerView: 2,
+            grid: {
+              rows: 1,
+              fill: "row" | "column",
+            },
+            spaceBetween: 12,
+          },
+          768: {
+            slidesPerView: 3,
+            grid: {
+              rows: 1,
+              fill: "row" | "column",
+            },
+            spaceBetween: 30,
+          },
+          1024: {
+            slidesPerView: 3,
+            grid: {
+              rows: 1,
+              fill: "row" | "column",
+            },
+            spaceBetween: 30,
+          },
+          1199: {
+            slidesPerView: 3,
+            grid: {
+              rows: 1,
+              fill: "row" | "column",
+            },
+            spaceBetween: 30,
+          },
+          1399: {
+            slidesPerView: 3,
+            grid: {
+              rows: 1,
+              fill: "row" | "column",
+            },
+            spaceBetween: 30,
+          },
+          1499: {
+            slidesPerView: 3,
+            grid: {
+              rows: 1,
+              fill: "row" | "column",
+            },
+            spaceBetween: 30,
+          },
+        },
+      });
+    </script>
             <div class="shopify-section-template">
               <section class="service-area">
                 <div class="container">
@@ -339,14 +469,16 @@
     <div class="shopify-section-template">
       <section class="collection-list">
         <div class="container">
-      <div class="section-captured">
-        <div class="section-title">
-          <h2>New jewelrys</h2>
+          <div class="section-capture">
+          <div class="section-title">
+            <h2 class="mr-0 fade-in">New jewelrys</h2>
+          </div>
         </div>
-      </div>
       
-   
+          <div class="collection-wrap">
+            <div class="swiper collection-slider">
           <div class="swiper-wrapper">
+            <div class="swiper-slide">
           <!-- PRODUCT CARD 1 -->
           <div class="product-card">
             <span class="badge-discount">25%</span>
@@ -394,13 +526,162 @@
               </p>
             </div>
           </div>
-
+          </div>
+          <div class="swiper-slide">
           <!-- PRODUCT CARD 2 -->
           <div class="product-card">
             <span class="badge-discount">45%</span>
 
             <div class="product-image">
-              <img src="jewelry-product-56.jpg" alt="Jewelry" />
+              <img src="jewelry-product-7.jpg" alt="Jewelry" />
+
+              <div class="hover-overlay">
+                <div class="icons-box">
+                  <span><i class="ri-heart-line"></i></span>
+                  <span><i class="ri-eye-line"></i></span>
+                </div>
+
+                <div class="variant-box">
+                  <select>
+                    <option>Gold</option>
+                    <option>Brown</option>
+                    <option>Silver</option>
+                  </select>
+
+                  <div class="qty-box">
+                    <button class="qty-btn">−</button>
+                    <span class="qty">1</span>
+                    <button class="qty-btn">+</button>
+                  </div>
+                </div>
+
+                <button class="add-cart-btn">ADD TO CART</button>
+              </div>
+            </div>
+
+            <div class="timer">
+              <div><strong>1749</strong><span>DAY</span></div>
+              <div><strong>07</strong><span>HRS</span></div>
+              <div><strong>39</strong><span>MIN</span></div>
+              <div><strong>47</strong><span>SEC</span></div>
+            </div>
+
+            <div class="product-info">
+              <p class="category">JEWELRY</p>
+              <h3 class="product-title">Simple Pearl earings</h3>
+
+              <p class="price">
+                Rs. 15.00 <span class="old-price">Rs. 20.00</span>
+              </p>
+            </div>
+          </div>
+          </div>
+          <div class="swiper-slide">
+          <!-- PRODUCT CARD 3 -->
+          <div class="product-card">
+            <span class="badge-discount">64%</span>
+
+            <div class="product-image">
+              <img src="jewelry-product-8.webp" alt="Jewelry" />
+
+              <div class="hover-overlay">
+                <div class="icons-box">
+                  <span><i class="ri-heart-line"></i></span>
+                  <span><i class="ri-eye-line"></i></span>
+                </div>
+
+                <div class="variant-box">
+                  <select>
+                    <option>Gold</option>
+                    <option>Brown</option>
+                    <option>Silver</option>
+                  </select>
+
+                  <div class="qty-box">
+                    <button class="qty-btn">−</button>
+                    <span class="qty">1</span>
+                    <button class="qty-btn">+</button>
+                  </div>
+                </div>
+
+                <button class="add-cart-btn">ADD TO CART</button>
+              </div>
+            </div>
+
+            <div class="timer">
+              <div><strong>1749</strong><span>DAY</span></div>
+              <div><strong>07</strong><span>HRS</span></div>
+              <div><strong>39</strong><span>MIN</span></div>
+              <div><strong>47</strong><span>SEC</span></div>
+            </div>
+
+            <div class="product-info">
+              <p class="category">JEWELRY</p>
+              <h3 class="product-title">Simple Pearl earings</h3>
+
+              <p class="price">
+                Rs. 15.00 <span class="old-price">Rs. 20.00</span>
+              </p>
+            </div>
+          </div>
+          </div>
+          <div class="swiper-slide">
+          <!-- PRODUCT CARD 4 -->
+          <div class="product-card">
+            <span class="badge-discount">68%</span>
+
+            <div class="product-image">
+              <img src="jewelry-product-9.webp" alt="Jewelry" />
+
+              <div class="hover-overlay">
+                <div class="icons-box">
+                  <span><i class="ri-heart-line"></i></span>
+                  <span><i class="ri-eye-line"></i></span>
+                </div>
+
+                <div class="variant-box">
+                  <select>
+                    <option>Gold</option>
+                    <option>Brown</option>
+                    <option>Silver</option>
+                  </select>
+
+                  <div class="qty-box">
+                    <button class="qty-btn">−</button>
+                    <span class="qty">1</span>
+                    <button class="qty-btn">+</button>
+                  </div>
+                </div>
+
+                <button class="add-cart-btn">ADD TO CART</button>
+              </div>
+            </div>
+
+            <div class="timer">
+              <div><strong>1749</strong><span>DAY</span></div>
+              <div><strong>07</strong><span>HRS</span></div>
+              <div><strong>39</strong><span>MIN</span></div>
+              <div><strong>47</strong><span>SEC</span></div>
+            </div>
+
+            <div class="product-info">
+              <p class="category">JEWELRY</p>
+              <h3 class="product-title">Simple Pearl earings</h3>
+
+              <p class="price">
+                Rs. 15.00 <span class="old-price">Rs. 20.00</span>
+              </p>
+            </div>
+          </div>
+          </div>
+
+          <!-- PRODUCT CARD 5 -->
+           <div class="swiper-slide">
+          <div class="product-card">
+            <span class="badge-discount">56%</span>
+
+            <div class="product-image">
+              <img src="jewelry-product-10.webp" alt="Jewelry" />
 
               <div class="hover-overlay">
                 <div class="icons-box">
@@ -442,13 +723,15 @@
               </p>
             </div>
           </div>
+          </div>
 
-          <!-- PRODUCT CARD 3 -->
+          <!-- PRODUCT CARD 6 -->
+           <div class="swiper-slide">
           <div class="product-card">
-            <span class="badge-discount">64%</span>
+            <!-- <span class="badge-discount">64%</span> -->
 
             <div class="product-image">
-              <img src="jewelry-product-52 (1).webp" alt="Jewelry" />
+              <img src="jewelry-product-11.webp" alt="Jewelry" />
 
               <div class="hover-overlay">
                 <div class="icons-box">
@@ -490,13 +773,15 @@
               </p>
             </div>
           </div>
+          </div>
 
-          <!-- PRODUCT CARD 4 -->
+          <!-- PRODUCT CARD 7 -->
+           <div class="swiper-slide">
           <div class="product-card">
-            <span class="badge-discount">68%</span>
+            <!-- <span class="badge-discount">68%</span> -->
 
             <div class="product-image">
-              <img src="jewelry-product-46.webp" alt="Jewelry" />
+              <img src="jewelry-product-12.webp" alt="Jewelry" />
 
               <div class="hover-overlay">
                 <div class="icons-box">
@@ -538,6 +823,252 @@
               </p>
            </div>
           </div>
+          </div>
+          <div class="swiper-slide">
+          <!-- PRODUCT CARD 8 -->
+          <div class="product-card">
+            <!-- <span class="badge-discount">25%</span> -->
+
+            <div class="product-image">
+              <img src="jewelry-product-13.webp" alt="Jewelry" />
+
+              <div class="hover-overlay">
+                <div class="icons-box">
+                  <span><i class="ri-heart-line"></i></span>
+                  <span><i class="ri-eye-line"></i></span>
+                </div>
+
+                <div class="variant-box">
+                  <select>
+                    <option>Gold</option>
+                    <option>Brown</option>
+                    <option>Silver</option>
+                  </select>
+
+                  <div class="qty-box">
+                    <button class="qty-btn">−</button>
+                    <span class="qty">1</span>
+                    <button class="qty-btn">+</button>
+                  </div>
+                </div>
+
+                <button class="add-cart-btn">ADD TO CART</button>
+              </div>
+            </div>
+
+            <div class="timer">
+              <div><strong>1749</strong><span>DAY</span></div>
+              <div><strong>07</strong><span>HRS</span></div>
+              <div><strong>39</strong><span>MIN</span></div>
+              <div><strong>47</strong><span>SEC</span></div>
+            </div>
+
+            <div class="product-info">
+              <p class="category">JEWELRY</p>
+              <h3 class="product-title">Simple Pearl earings</h3>
+
+              <p class="price">
+                Rs. 15.00 <span class="old-price">Rs. 20.00</span>
+              </p>
+            </div>
+          </div>
+          </div>
+          <div class="swiper-slide">
+          <!-- PRODUCT CARD 9 -->
+          <div class="product-card">
+            <span class="badge-discount">13%</span>
+
+            <div class="product-image">
+              <img src="jewelry-product-14.webp" alt="Jewelry" />
+
+              <div class="hover-overlay">
+                <div class="icons-box">
+                  <span><i class="ri-heart-line"></i></span>
+                  <span><i class="ri-eye-line"></i></span>
+                </div>
+
+                <div class="variant-box">
+                  <select>
+                    <option>Gold</option>
+                    <option>Brown</option>
+                    <option>Silver</option>
+                  </select>
+
+                  <div class="qty-box">
+                    <button class="qty-btn">−</button>
+                    <span class="qty">1</span>
+                    <button class="qty-btn">+</button>
+                  </div>
+                </div>
+
+                <button class="add-cart-btn">ADD TO CART</button>
+              </div>
+            </div>
+
+            <div class="timer">
+              <div><strong>1749</strong><span>DAY</span></div>
+              <div><strong>07</strong><span>HRS</span></div>
+              <div><strong>39</strong><span>MIN</span></div>
+              <div><strong>47</strong><span>SEC</span></div>
+            </div>
+
+            <div class="product-info">
+              <p class="category">JEWELRY</p>
+              <h3 class="product-title">Simple Pearl earings</h3>
+
+              <p class="price">
+                Rs. 15.00 <span class="old-price">Rs. 20.00</span>
+              </p>
+            </div>
+          </div>
+          </div>
+          <div class="swiper-slide">
+          <!-- PRODUCT CARD 10 -->
+          <div class="product-card">
+            <!-- <span class="badge-discount">25%</span> -->
+
+            <div class="product-image">
+              <img src="jewelry-product-15.webp" alt="Jewelry" />
+
+              <div class="hover-overlay">
+                <div class="icons-box">
+                  <span><i class="ri-heart-line"></i></span>
+                  <span><i class="ri-eye-line"></i></span>
+                </div>
+
+                <div class="variant-box">
+                  <select>
+                    <option>Gold</option>
+                    <option>Brown</option>
+                    <option>Silver</option>
+                  </select>
+
+                  <div class="qty-box">
+                    <button class="qty-btn">−</button>
+                    <span class="qty">1</span>
+                    <button class="qty-btn">+</button>
+                  </div>
+                </div>
+
+                <button class="add-cart-btn">ADD TO CART</button>
+              </div>
+            </div>
+
+            <div class="timer">
+              <div><strong>1749</strong><span>DAY</span></div>
+              <div><strong>07</strong><span>HRS</span></div>
+              <div><strong>39</strong><span>MIN</span></div>
+              <div><strong>47</strong><span>SEC</span></div>
+            </div>
+
+            <div class="product-info">
+              <p class="category">JEWELRY</p>
+              <h3 class="product-title">Simple Pearl earings</h3>
+
+              <p class="price">
+                Rs. 15.00 <span class="old-price">Rs. 20.00</span>
+              </p>
+            </div>
+          </div>
+          </div>
+          <div class="swiper-slide">
+          <!-- PRODUCT CARD 11 -->
+          <div class="product-card">
+            <span class="badge-discount">20%</span>
+
+            <div class="product-image">
+              <img src="jewelry-product-16.webp" alt="Jewelry" />
+
+              <div class="hover-overlay">
+                <div class="icons-box">
+                  <span><i class="ri-heart-line"></i></span>
+                  <span><i class="ri-eye-line"></i></span>
+                </div>
+
+                <div class="variant-box">
+                  <select>
+                    <option>Gold</option>
+                    <option>Brown</option>
+                    <option>Silver</option>
+                  </select>
+
+                  <div class="qty-box">
+                    <button class="qty-btn">−</button>
+                    <span class="qty">1</span>
+                    <button class="qty-btn">+</button>
+                  </div>
+                </div>
+
+                <button class="add-cart-btn">ADD TO CART</button>
+              </div>
+            </div>
+
+            <div class="timer">
+              <div><strong>1749</strong><span>DAY</span></div>
+              <div><strong>07</strong><span>HRS</span></div>
+              <div><strong>39</strong><span>MIN</span></div>
+              <div><strong>47</strong><span>SEC</span></div>
+            </div>
+
+            <div class="product-info">
+              <p class="category">JEWELRY</p>
+              <h3 class="product-title">Simple Pearl earings</h3>
+
+              <p class="price">
+                Rs. 15.00 <span class="old-price">Rs. 20.00</span>
+              </p>
+            </div>
+          </div>
+          </div>
+          <div class="swiper-slide">
+          <!-- PRODUCT CARD 12 -->
+          <div class="product-card">
+            <!-- <span class="badge-discount">25%</span> -->
+
+            <div class="product-image">
+              <img src="jewelry-product-17.webp" alt="Jewelry" />
+
+              <div class="hover-overlay">
+                <div class="icons-box">
+                  <span><i class="ri-heart-line"></i></span>
+                  <span><i class="ri-eye-line"></i></span>
+                </div>
+
+                <div class="variant-box">
+                  <select>
+                    <option>Gold</option>
+                    <option>Brown</option>
+                    <option>Silver</option>
+                  </select>
+
+                  <div class="qty-box">
+                    <button class="qty-btn">−</button>
+                    <span class="qty">1</span>
+                    <button class="qty-btn">+</button>
+                  </div>
+                </div>
+
+                <button class="add-cart-btn">ADD TO CART</button>
+              </div>
+            </div>
+
+            <div class="timer">
+              <div><strong>1749</strong><span>DAY</span></div>
+              <div><strong>07</strong><span>HRS</span></div>
+              <div><strong>39</strong><span>MIN</span></div>
+              <div><strong>47</strong><span>SEC</span></div>
+            </div>
+
+            <div class="product-info">
+              <p class="category">JEWELRY</p>
+              <h3 class="product-title">Simple Pearl earings</h3>
+
+              <p class="price">
+                Rs. 15.00 <span class="old-price">Rs. 20.00</span>
+              </p>
+            </div>
+          </div>
+          </div>
          </div>
          <div class="view-collection">
               <a class="btn-style" href="/collections/xyz">
@@ -545,8 +1076,103 @@
               </a>
             </div>
         </div>
+        </div>
+        </div>
       </section>
     </div>
+    <script type="text/javascript">
+      var swiper = new Swiper(".collection-slider", {
+        slidesPerView: 4,
+        spaceBetween: 30,
+        observer: true,
+        observeParents: true,
+        watchSlidesProgress: true,
+        pagination: {
+          el: ".swiper-pagination",
+          clickable: true,
+        },
+        autoplay: {
+          delay: 5000000000000,
+          disableOnInteraction: false,
+          pauseOnMouseEnter: true,
+        },
+        speed: 1000,
+        breakpoints: {
+          0: {
+            slidesPerView: 1,
+            grid: {
+              rows: 1,
+              fill: "row" | "column",
+            },
+            spaceBetween: 12,
+          },
+          320: {
+            slidesPerView: 1,
+            grid: {
+              rows: 1,
+              fill: "row" | "column",
+            },
+            spaceBetween: 12,
+          },
+           360: {
+            slidesPerView: 2,
+            grid: {
+              rows: 1,
+              fill: "row" | "column",
+            },
+            spaceBetween: 12,
+          },
+          540: {
+            slidesPerView: 2,
+            grid: {
+              rows: 1,
+              fill: "row" | "column",
+            },
+            spaceBetween: 12,
+          },
+          640: {
+            slidesPerView: 3,
+            grid: {
+              rows: 1,
+              fill: "row" | "column",
+            },
+            spaceBetween: 12,
+          },
+          768: {
+            slidesPerView: 3,
+            grid: {
+              rows: 1,
+              fill: "row" | "column",
+            },
+            spaceBetween: 30,
+          },
+          1024: {
+            slidesPerView: 3,
+            grid: {
+              rows: 1,
+              fill: "row" | "column",
+            },
+            spaceBetween: 30,
+          },
+          1199: {
+            slidesPerView: 4,
+            grid: {
+              rows: 1,
+              fill: "row" | "column",
+            },
+            spaceBetween: 30,
+          },
+          1499: {
+            slidesPerView: 4,
+            grid: {
+              rows: 1,
+              fill: "row" | "column",
+            },
+            spaceBetween: 30,
+          },
+        },
+      });
+    </script>
             
             <div id="shoopify-section">
               <section class="video-deal-template">
@@ -597,17 +1223,19 @@
                 </div>
               </section>
             </div>
-        <div class="shopify-section">
-      <section class="collection-list border">
+            <div class="shopify-section-template">
+      <section class="collection-list">
         <div class="container">
-      <div class="section-captured">
-        <div class="section-title">
-          <h2>Trending products</h2>
+          <div class="section-capture">
+          <div class="section-title">
+            <h2 class="mr-0 fade-in">Trending products</h2>
+          </div>
         </div>
-      </div>
       
-   
+          <div class="collection-wrap">
+            <div class="swiper collection-slider">
           <div class="swiper-wrapper">
+            <div class="swiper-slide">
           <!-- PRODUCT CARD 1 -->
           <div class="product-card">
             <span class="badge-discount">25%</span>
@@ -655,13 +1283,162 @@
               </p>
             </div>
           </div>
-
+          </div>
+          <div class="swiper-slide">
           <!-- PRODUCT CARD 2 -->
           <div class="product-card">
-            <span class="badge-discount">45%</span>
+            <!-- <span class="badge-discount">45%</span> -->
 
             <div class="product-image">
-              <img src="jewelry-product-26.webp" alt="Jewelry" />
+              <img src="jewelry-product-13.webp" alt="Jewelry" />
+
+              <div class="hover-overlay">
+                <div class="icons-box">
+                  <span><i class="ri-heart-line"></i></span>
+                  <span><i class="ri-eye-line"></i></span>
+                </div>
+
+                <div class="variant-box">
+                  <select>
+                    <option>Gold</option>
+                    <option>Brown</option>
+                    <option>Silver</option>
+                  </select>
+
+                  <div class="qty-box">
+                    <button class="qty-btn">−</button>
+                    <span class="qty">1</span>
+                    <button class="qty-btn">+</button>
+                  </div>
+                </div>
+
+                <button class="add-cart-btn">ADD TO CART</button>
+              </div>
+            </div>
+
+            <div class="timer">
+              <div><strong>1749</strong><span>DAY</span></div>
+              <div><strong>07</strong><span>HRS</span></div>
+              <div><strong>39</strong><span>MIN</span></div>
+              <div><strong>47</strong><span>SEC</span></div>
+            </div>
+
+            <div class="product-info">
+              <p class="category">JEWELRY</p>
+              <h3 class="product-title">Simple Pearl earings</h3>
+
+              <p class="price">
+                Rs. 15.00 <span class="old-price">Rs. 20.00</span>
+              </p>
+            </div>
+          </div>
+          </div>
+          <div class="swiper-slide">
+          <!-- PRODUCT CARD 3 -->
+          <div class="product-card">
+            <!-- <span class="badge-discount">64%</span> -->
+
+            <div class="product-image">
+              <img src="jewelry-product-15.webp" alt="Jewelry" />
+
+              <div class="hover-overlay">
+                <div class="icons-box">
+                  <span><i class="ri-heart-line"></i></span>
+                  <span><i class="ri-eye-line"></i></span>
+                </div>
+
+                <div class="variant-box">
+                  <select>
+                    <option>Gold</option>
+                    <option>Brown</option>
+                    <option>Silver</option>
+                  </select>
+
+                  <div class="qty-box">
+                    <button class="qty-btn">−</button>
+                    <span class="qty">1</span>
+                    <button class="qty-btn">+</button>
+                  </div>
+                </div>
+
+                <button class="add-cart-btn">ADD TO CART</button>
+              </div>
+            </div>
+
+            <div class="timer">
+              <div><strong>1749</strong><span>DAY</span></div>
+              <div><strong>07</strong><span>HRS</span></div>
+              <div><strong>39</strong><span>MIN</span></div>
+              <div><strong>47</strong><span>SEC</span></div>
+            </div>
+
+            <div class="product-info">
+              <p class="category">JEWELRY</p>
+              <h3 class="product-title">Simple Pearl earings</h3>
+
+              <p class="price">
+                Rs. 15.00 <span class="old-price">Rs. 20.00</span>
+              </p>
+            </div>
+          </div>
+          </div>
+          <div class="swiper-slide">
+          <!-- PRODUCT CARD 4 -->
+          <div class="product-card">
+            <span class="badge-discount">64%</span>
+
+            <div class="product-image">
+              <img src="jewelry-product-8.webp" alt="Jewelry" />
+
+              <div class="hover-overlay">
+                <div class="icons-box">
+                  <span><i class="ri-heart-line"></i></span>
+                  <span><i class="ri-eye-line"></i></span>
+                </div>
+
+                <div class="variant-box">
+                  <select>
+                    <option>Gold</option>
+                    <option>Brown</option>
+                    <option>Silver</option>
+                  </select>
+
+                  <div class="qty-box">
+                    <button class="qty-btn">−</button>
+                    <span class="qty">1</span>
+                    <button class="qty-btn">+</button>
+                  </div>
+                </div>
+
+                <button class="add-cart-btn">ADD TO CART</button>
+              </div>
+            </div>
+
+            <div class="timer">
+              <div><strong>1749</strong><span>DAY</span></div>
+              <div><strong>07</strong><span>HRS</span></div>
+              <div><strong>39</strong><span>MIN</span></div>
+              <div><strong>47</strong><span>SEC</span></div>
+            </div>
+
+            <div class="product-info">
+              <p class="category">JEWELRY</p>
+              <h3 class="product-title">Simple Pearl earings</h3>
+
+              <p class="price">
+                Rs. 15.00 <span class="old-price">Rs. 20.00</span>
+              </p>
+            </div>
+          </div>
+          </div>
+
+          <!-- PRODUCT CARD 5 -->
+           <div class="swiper-slide">
+          <div class="product-card">
+            <span class="badge-discount">56%</span>
+
+            <div class="product-image">
+              <img src="jewelry-product-10.webp" alt="Jewelry" />
 
               <div class="hover-overlay">
                 <div class="icons-box">
@@ -703,13 +1480,15 @@
               </p>
             </div>
           </div>
+          </div>
 
-          <!-- PRODUCT CARD 3 -->
+          <!-- PRODUCT CARD 6 -->
+           <div class="swiper-slide">
           <div class="product-card">
-            <span class="badge-discount">64%</span>
+            <!-- <span class="badge-discount">64%</span> -->
 
             <div class="product-image">
-              <img src="jewelry-product-21.webp" alt="Jewelry" />
+              <img src="jewelry-product-17.webp" alt="Jewelry" />
 
               <div class="hover-overlay">
                 <div class="icons-box">
@@ -751,13 +1530,15 @@
               </p>
             </div>
           </div>
+          </div>
 
-          <!-- PRODUCT CARD 4 -->
+          <!-- PRODUCT CARD 7 -->
+           <div class="swiper-slide">
           <div class="product-card">
-            <span class="badge-discount">68%</span>
+            <!-- <span class="badge-discount">68%</span> -->
 
             <div class="product-image">
-              <img src="jewelry-product-46.webp" alt="Jewelry" />
+              <img src="jewelry-product-12.webp" alt="Jewelry" />
 
               <div class="hover-overlay">
                 <div class="icons-box">
@@ -799,6 +1580,252 @@
               </p>
            </div>
           </div>
+          </div>
+          <div class="swiper-slide">
+          <!-- PRODUCT CARD 8 -->
+          <div class="product-card">
+            <!-- <span class="badge-discount">25%</span> -->
+
+            <div class="product-image">
+              <img src="jewelry-product-9.webp" alt="Jewelry" />
+
+              <div class="hover-overlay">
+                <div class="icons-box">
+                  <span><i class="ri-heart-line"></i></span>
+                  <span><i class="ri-eye-line"></i></span>
+                </div>
+
+                <div class="variant-box">
+                  <select>
+                    <option>Gold</option>
+                    <option>Brown</option>
+                    <option>Silver</option>
+                  </select>
+
+                  <div class="qty-box">
+                    <button class="qty-btn">−</button>
+                    <span class="qty">1</span>
+                    <button class="qty-btn">+</button>
+                  </div>
+                </div>
+
+                <button class="add-cart-btn">ADD TO CART</button>
+              </div>
+            </div>
+
+            <div class="timer">
+              <div><strong>1749</strong><span>DAY</span></div>
+              <div><strong>07</strong><span>HRS</span></div>
+              <div><strong>39</strong><span>MIN</span></div>
+              <div><strong>47</strong><span>SEC</span></div>
+            </div>
+
+            <div class="product-info">
+              <p class="category">JEWELRY</p>
+              <h3 class="product-title">Simple Pearl earings</h3>
+
+              <p class="price">
+                Rs. 15.00 <span class="old-price">Rs. 20.00</span>
+              </p>
+            </div>
+          </div>
+          </div>
+          <div class="swiper-slide">
+          <!-- PRODUCT CARD 9 -->
+          <div class="product-card">
+            <span class="badge-discount">13%</span>
+
+            <div class="product-image">
+              <img src="jewelry-product-11.webp" alt="Jewelry" />
+
+              <div class="hover-overlay">
+                <div class="icons-box">
+                  <span><i class="ri-heart-line"></i></span>
+                  <span><i class="ri-eye-line"></i></span>
+                </div>
+
+                <div class="variant-box">
+                  <select>
+                    <option>Gold</option>
+                    <option>Brown</option>
+                    <option>Silver</option>
+                  </select>
+
+                  <div class="qty-box">
+                    <button class="qty-btn">−</button>
+                    <span class="qty">1</span>
+                    <button class="qty-btn">+</button>
+                  </div>
+                </div>
+
+                <button class="add-cart-btn">ADD TO CART</button>
+              </div>
+            </div>
+
+            <div class="timer">
+              <div><strong>1749</strong><span>DAY</span></div>
+              <div><strong>07</strong><span>HRS</span></div>
+              <div><strong>39</strong><span>MIN</span></div>
+              <div><strong>47</strong><span>SEC</span></div>
+            </div>
+
+            <div class="product-info">
+              <p class="category">JEWELRY</p>
+              <h3 class="product-title">Simple Pearl earings</h3>
+
+              <p class="price">
+                Rs. 15.00 <span class="old-price">Rs. 20.00</span>
+              </p>
+            </div>
+          </div>
+          </div>
+          <div class="swiper-slide">
+          <!-- PRODUCT CARD 10 -->
+          <div class="product-card">
+            <!-- <span class="badge-discount">25%</span> -->
+
+            <div class="product-image">
+              <img src="jewelry-product-14.webp" alt="Jewelry" />
+
+              <div class="hover-overlay">
+                <div class="icons-box">
+                  <span><i class="ri-heart-line"></i></span>
+                  <span><i class="ri-eye-line"></i></span>
+                </div>
+
+                <div class="variant-box">
+                  <select>
+                    <option>Gold</option>
+                    <option>Brown</option>
+                    <option>Silver</option>
+                  </select>
+
+                  <div class="qty-box">
+                    <button class="qty-btn">−</button>
+                    <span class="qty">1</span>
+                    <button class="qty-btn">+</button>
+                  </div>
+                </div>
+
+                <button class="add-cart-btn">ADD TO CART</button>
+              </div>
+            </div>
+
+            <div class="timer">
+              <div><strong>1749</strong><span>DAY</span></div>
+              <div><strong>07</strong><span>HRS</span></div>
+              <div><strong>39</strong><span>MIN</span></div>
+              <div><strong>47</strong><span>SEC</span></div>
+            </div>
+
+            <div class="product-info">
+              <p class="category">JEWELRY</p>
+              <h3 class="product-title">Simple Pearl earings</h3>
+
+              <p class="price">
+                Rs. 15.00 <span class="old-price">Rs. 20.00</span>
+              </p>
+            </div>
+          </div>
+          </div>
+          <div class="swiper-slide">
+          <!-- PRODUCT CARD 11 -->
+          <div class="product-card">
+            <span class="badge-discount">20%</span>
+
+            <div class="product-image">
+              <img src="jewelry-product-7.webp" alt="Jewelry" />
+
+              <div class="hover-overlay">
+                <div class="icons-box">
+                  <span><i class="ri-heart-line"></i></span>
+                  <span><i class="ri-eye-line"></i></span>
+                </div>
+
+                <div class="variant-box">
+                  <select>
+                    <option>Gold</option>
+                    <option>Brown</option>
+                    <option>Silver</option>
+                  </select>
+
+                  <div class="qty-box">
+                    <button class="qty-btn">−</button>
+                    <span class="qty">1</span>
+                    <button class="qty-btn">+</button>
+                  </div>
+                </div>
+
+                <button class="add-cart-btn">ADD TO CART</button>
+              </div>
+            </div>
+
+            <div class="timer">
+              <div><strong>1749</strong><span>DAY</span></div>
+              <div><strong>07</strong><span>HRS</span></div>
+              <div><strong>39</strong><span>MIN</span></div>
+              <div><strong>47</strong><span>SEC</span></div>
+            </div>
+
+            <div class="product-info">
+              <p class="category">JEWELRY</p>
+              <h3 class="product-title">Simple Pearl earings</h3>
+
+              <p class="price">
+                Rs. 15.00 <span class="old-price">Rs. 20.00</span>
+              </p>
+            </div>
+          </div>
+          </div>
+          <div class="swiper-slide">
+          <!-- PRODUCT CARD 12 -->
+          <div class="product-card">
+            <!-- <span class="badge-discount">25%</span> -->
+
+            <div class="product-image">
+              <img src="jewelry-product-16.webp" alt="Jewelry" />
+
+              <div class="hover-overlay">
+                <div class="icons-box">
+                  <span><i class="ri-heart-line"></i></span>
+                  <span><i class="ri-eye-line"></i></span>
+                </div>
+
+                <div class="variant-box">
+                  <select>
+                    <option>Gold</option>
+                    <option>Brown</option>
+                    <option>Silver</option>
+                  </select>
+
+                  <div class="qty-box">
+                    <button class="qty-btn">−</button>
+                    <span class="qty">1</span>
+                    <button class="qty-btn">+</button>
+                  </div>
+                </div>
+
+                <button class="add-cart-btn">ADD TO CART</button>
+              </div>
+            </div>
+
+            <div class="timer">
+              <div><strong>1749</strong><span>DAY</span></div>
+              <div><strong>07</strong><span>HRS</span></div>
+              <div><strong>39</strong><span>MIN</span></div>
+              <div><strong>47</strong><span>SEC</span></div>
+            </div>
+
+            <div class="product-info">
+              <p class="category">JEWELRY</p>
+              <h3 class="product-title">Simple Pearl earings</h3>
+
+              <p class="price">
+                Rs. 15.00 <span class="old-price">Rs. 20.00</span>
+              </p>
+            </div>
+          </div>
+          </div>
          </div>
          <div class="view-collection">
               <a class="btn-style" href="/collections/xyz">
@@ -806,8 +1833,103 @@
               </a>
             </div>
         </div>
+        </div>
+        </div>
       </section>
     </div>
+        <script type="text/javascript">
+      var swiper = new Swiper(".collection-slider", {
+        slidesPerView: 4,
+        spaceBetween: 30,
+        observer: true,
+        observeParents: true,
+        watchSlidesProgress: true,
+        pagination: {
+          el: ".swiper-pagination",
+          clickable: true,
+        },
+        autoplay: {
+          delay: 5000000000000,
+          disableOnInteraction: false,
+          pauseOnMouseEnter: true,
+        },
+        speed: 1000,
+        breakpoints: {
+          0: {
+            slidesPerView: 1,
+            grid: {
+              rows: 1,
+              fill: "row" | "column",
+            },
+            spaceBetween: 12,
+          },
+          320: {
+            slidesPerView: 1,
+            grid: {
+              rows: 1,
+              fill: "row" | "column",
+            },
+            spaceBetween: 12,
+          },
+           360: {
+            slidesPerView: 2,
+            grid: {
+              rows: 1,
+              fill: "row" | "column",
+            },
+            spaceBetween: 12,
+          },
+          540: {
+            slidesPerView: 2,
+            grid: {
+              rows: 1,
+              fill: "row" | "column",
+            },
+            spaceBetween: 12,
+          },
+          640: {
+            slidesPerView: 3,
+            grid: {
+              rows: 1,
+              fill: "row" | "column",
+            },
+            spaceBetween: 12,
+          },
+          768: {
+            slidesPerView: 3,
+            grid: {
+              rows: 1,
+              fill: "row" | "column",
+            },
+            spaceBetween: 30,
+          },
+          1024: {
+            slidesPerView: 3,
+            grid: {
+              rows: 1,
+              fill: "row" | "column",
+            },
+            spaceBetween: 30,
+          },
+          1199: {
+            slidesPerView: 4,
+            grid: {
+              rows: 1,
+              fill: "row" | "column",
+            },
+            spaceBetween: 30,
+          },
+          1499: {
+            slidesPerView: 4,
+            grid: {
+              rows: 1,
+              fill: "row" | "column",
+            },
+            spaceBetween: 30,
+          },
+        },
+      });
+    </script>
     <div class="shopify-section-template">
       <section class="testimonial">
         <div class="container">
@@ -816,7 +1938,8 @@
               <h2 class="mr-0 fade-in">Happy customer</h2>
             </div>
           </div>
-          <div class="testimonial-slider swiper swiper-backface-hidden" id="testi-template--18033474699401__testimonial">
+          <div class="testimonial-slider swiper swiper-backface-hidden">
+            <div class="swiper testi-slider">
             <div class="swiper-wrapper">
               <div class="swiper-slide">
                 <div class="testi-content">
@@ -883,26 +2006,166 @@
                       </span>
                     </div>
                   </div>
-                </div>
-                </div>
-              </div>
-              
-            </div>              
-          </div>
-            <div class="swiper-arrow">
-              <span class="arrow-prev arrow-prev-template--18033474699401__testimonial">
-                <i class="feather-arrow-left"></i>
-              </span>
-              <span class="arrow-next arrow-next-template--18033474699401__testimonial">
-                <i class="feather-arrow-right"></i>
-              </span>
+                 </div>
+               </div>
+               <div class="swiper-slide">
+                <div class="testi-content">
+                  <div class="testi-desc">
+                    <span class="starrating">
+                      <i class="ri-star-fill"></i>
+                      <i class="ri-star-fill"></i>
+                      <i class="ri-star-fill"></i>
+                      <i class="ri-star-fill"></i>
+                      <i class="ri-star-fill"></i>
+                      <span class="text">( 4.0 Reviews )</span>
+                    </span>
+                    <P class="mr-0">
+                      Lorem ipsum dolor sit, amet consectetur adipisicing elit. Facilis possimus, blanditiis,laboriosam odit ullam saepe officia consectetur ipsam voluptates laudantium voluptas?ullam facere ex neque exercitationem maiores vitae odit, temporibus magnam animi iusto.
+                    </P>
+                  </div>
+                  <div class="img-content">
+                    <div class="image-user">
+                      <span class="quots-img">
+                        <img src="jewelry-testi-3.avif" alt="user image">
+                      </span>
+                      <div class="test-author">
+                        <h6 class="mr-0">Kristen brown</h6>
+                        <span>Company Ceo</span>
+                      </div>
+                    </div>
+                    <div class="qoutes-icon">
+                      <span class="qu-icon">
+                        <i class="ri-double-quotes-r"></i>
+                      </span>
+                    </div>
+                  </div>
+                 </div>
+               </div>
+               <div class="swiper-slide">
+                <div class="testi-content">
+                  <div class="testi-desc">
+                    <span class="starrating">
+                      <i class="ri-star-fill"></i>
+                      <i class="ri-star-fill"></i>
+                      <i class="ri-star-fill"></i>
+                      <i class="ri-star-fill"></i>
+                      <i class="ri-star-fill"></i>
+                      <span class="text">( 4.0 Reviews )</span>
+                    </span>
+                    <P class="mr-0">
+                      Lorem ipsum dolor sit, amet consectetur adipisicing elit. Facilis possimus, blanditiis,laboriosam odit ullam saepe officia consectetur ipsam voluptates laudantium voluptas?ullam facere ex neque exercitationem maiores vitae odit, temporibus magnam animi iusto.
+                    </P>
+                  </div>
+                  <div class="img-content">
+                    <div class="image-user">
+                      <span class="quots-img">
+                        <img src="jewelry-testi-4.webp" alt="user image">
+                      </span>
+                      <div class="test-author">
+                        <h6 class="mr-0">Michael smith</h6>
+                        <span>Customer</span>
+                      </div>
+                    </div>
+                    <div class="qoutes-icon">
+                      <span class="qu-icon">
+                        <i class="ri-double-quotes-r"></i>
+                      </span>
+                    </div>
+                  </div>
+                 </div>
+               </div>
+              </div>              
             </div>
-            <span class="swiper-notification" aria-live="assertive" aria-atomic="true"></span>
           </div>
         </div>
-        
       </section>
     </div>
+    <script type="text/javascript">
+      var swiper = new Swiper(".testi-slider", {
+        slidesPerView: 1,
+        spaceBetween: 30,
+        autoplay: {
+          delay: 5000,
+          disableOnInteraction: false,
+          pauseOnMouseEnter: true,
+        },
+        speed: 1000,
+        breakpoints: {
+          0: {
+            slidesPerView: 1,
+            grid: {
+              rows: 1,
+              fill: "row" | "column",
+            },
+            spaceBetween: 12,
+          },
+          320: {
+            slidesPerView: 1,
+            grid: {
+              rows: 1,
+              fill: "row" | "column",
+            },
+            spaceBetween: 12,
+          },
+           360: {
+            slidesPerView: 2,
+            grid: {
+              rows: 1,
+              fill: "row" | "column",
+            },
+            spaceBetween: 12,
+          },
+          540: {
+            slidesPerView: 1,
+            grid: {
+              rows: 1,
+              fill: "row" | "column",
+            },
+            spaceBetween: 12,
+          },
+          640: {
+            slidesPerView: 1,
+            grid: {
+              rows: 1,
+              fill: "row" | "column",
+            },
+            spaceBetween: 12,
+          },
+          768: {
+            slidesPerView: 1,
+            grid: {
+              rows: 1,
+              fill: "row" | "column",
+            },
+            spaceBetween: 30,
+          },
+          1024: {
+            slidesPerView: 2,
+            grid: {
+              rows: 1,
+              fill: "row" | "column",
+            },
+            spaceBetween: 30,
+          },
+          1199: {
+            slidesPerView: 2,
+            grid: {
+              rows: 1,
+              fill: "row" | "column",
+            },
+            spaceBetween: 30,
+          },
+          1499: {
+            slidesPerView: 2,
+            grid: {
+              rows: 1,
+              fill: "row" | "column",
+            },
+            spaceBetween: 30,
+          },
+        },
+      });
+    </script>
     <div class="shopify-section-template">
       <section class="home-blog">
         <div class="container">
@@ -911,39 +2174,12 @@
               <h2 class="mr-0 fade-in">Jewelrys news</h2>
             </div>
           </div>
-          <div class="blog-slider">
+            <div class="swiper blog-slider">
             <div class="swiper-wrapper">
               <div class="swiper-slide">
                 <div class="blog-block">
                   <a href="#" class="blog-img ratio">
                     <img src="jewelry-blog-8_1c3cdfa3-a7b1-4343-be06-30d5638e370b.webp" alt="jewelry blog">
-                    <span class="icon">
-                      <i class="ri-arrow-right-line"></i>
-                    </span>
-                    ::after
-                  </a>
-                  <span class="date-time">
-                    <span class="date">18,</span>
-                    
-                    <span class="time">Mar</span>
-                    <span class="year">2025</span>
-                    <span>By Anndrew johns</span>
-                  </span>
-                  <div class="blog-post-content">
-                    <div class="title-block">
-                      <a href="#" class="blog-title">Jewels as unique as...</a>
-                      <p class="mr-0 blog-desc">
-                        "As part of our mission create space foe women to express their sensually without shame fear or the patriarchal gaze ..."
-                      </p>
-                      <a href="#" class="btn-style read-more">Read more</a>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <div class="swiper-slide">
-                <div class="blog-block">
-                  <a href="#" class="blog-img ratio">
-                    <img src="jewelry-blog-5_3cf647c3-7ce1-4f2c-bcc8-8289878be83c.webp" alt="jewelry blog">
                     <span class="icon">
                       <i class="ri-arrow-right-line"></i>
                     </span>
@@ -994,12 +2230,223 @@
                   </div>
                 </div>
               </div>
+              <div class="swiper-slide">
+                <div class="blog-block">
+                  <a href="#" class="blog-img ratio">
+                    <img src="jewelry-blog-2_f99fac11-0d22-4081-94bc-cd2ec791c782.webp" alt="jewelry blog">
+                    <span class="icon">
+                      <i class="ri-arrow-right-line"></i>
+                    </span>
+                    ::after
+                  </a>
+                  <span class="date-time">
+                    <span class="date">18,</span>
+                    
+                    <span class="time">Mar</span>
+                    <span class="year">2025</span>
+                    <span>By Anndrew johns</span>
+                  </span>
+                  <div class="blog-post-content">
+                    <div class="title-block">
+                      <a href="#" class="blog-title">Jewels as unique as...</a>
+                      <p class="mr-0 blog-desc">
+                        "As part of our mission create space foe women to express their sensually without shame fear or the patriarchal gaze ..."
+                      </p>
+                      <a href="#" class="btn-style read-more">Read more</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+               <div class="swiper-slide">
+                <div class="blog-block">
+                  <a href="#" class="blog-img ratio">
+                    <img src="jewelry-blog-3_5c484272-7a2f-456b-9197-f56b9189f283.webp" alt="jewelry blog">
+                    <span class="icon">
+                      <i class="ri-arrow-right-line"></i>
+                    </span>
+                    ::after
+                  </a>
+                  <span class="date-time">
+                    <span class="date">18,</span>
+                    
+                    <span class="time">Mar</span>
+                    <span class="year">2025</span>
+                    <span>By Anndrew johns</span>
+                  </span>
+                  <div class="blog-post-content">
+                    <div class="title-block">
+                      <a href="#" class="blog-title">Jewels as unique as...</a>
+                      <p class="mr-0 blog-desc">
+                        "As part of our mission create space foe women to express their sensually without shame fear or the patriarchal gaze ..."
+                      </p>
+                      <a href="#" class="btn-style read-more">Read more</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+               <div class="swiper-slide">
+                <div class="blog-block">
+                  <a href="#" class="blog-img ratio">
+                    <img src="jewelry-blog-4_353fee00-faa9-421d-99bb-f4fe9cb5c1a2.webp" alt="jewelry blog">
+                    <span class="icon">
+                      <i class="ri-arrow-right-line"></i>
+                    </span>
+                    ::after
+                  </a>
+                  <span class="date-time">
+                    <span class="date">18,</span>
+                    
+                    <span class="time">Mar</span>
+                    <span class="year">2025</span>
+                    <span>By Anndrew johns</span>
+                  </span>
+                  <div class="blog-post-content">
+                    <div class="title-block">
+                      <a href="#" class="blog-title">Jewels as unique as...</a>
+                      <p class="mr-0 blog-desc">
+                        "As part of our mission create space foe women to express their sensually without shame fear or the patriarchal gaze ..."
+                      </p>
+                      <a href="#" class="btn-style read-more">Read more</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+               <div class="swiper-slide">
+                <div class="blog-block">
+                  <a href="#" class="blog-img ratio">
+                    <img src="jewelry-blog-5_3cf647c3-7ce1-4f2c-bcc8-8289878be83c.webp" alt="jewelry blog">
+                    <span class="icon">
+                      <i class="ri-arrow-right-line"></i>
+                    </span>
+                    ::after
+                  </a>
+                  <span class="date-time">
+                    <span class="date">18,</span>
+                    
+                    <span class="time">Mar</span>
+                    <span class="year">2025</span>
+                    <span>By Anndrew johns</span>
+                  </span>
+                  <div class="blog-post-content">
+                    <div class="title-block">
+                      <a href="#" class="blog-title">Jewels as unique as...</a>
+                      <p class="mr-0 blog-desc">
+                        "As part of our mission create space foe women to express their sensually without shame fear or the patriarchal gaze ..."
+                      </p>
+                      <a href="#" class="btn-style read-more">Read more</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+               <div class="swiper-slide">
+                <div class="blog-block">
+                  <a href="#" class="blog-img ratio">
+                    <img src="jewelry-blog-6_1e2f3da7-57c0-499e-94ee-6047231ac720.webp" alt="jewelry blog">
+                    <span class="icon">
+                      <i class="ri-arrow-right-line"></i>
+                    </span>
+                    ::after
+                  </a>
+                  <span class="date-time">
+                    <span class="date">18,</span>
+                    
+                    <span class="time">Mar</span>
+                    <span class="year">2025</span>
+                    <span>By Anndrew johns</span>
+                  </span>
+                  <div class="blog-post-content">
+                    <div class="title-block">
+                      <a href="#" class="blog-title">Jewels as unique as...</a>
+                      <p class="mr-0 blog-desc">
+                        "As part of our mission create space foe women to express their sensually without shame fear or the patriarchal gaze ..."
+                      </p>
+                      <a href="#" class="btn-style read-more">Read more</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+               <div class="swiper-slide">
+                <div class="blog-block">
+                  <a href="#" class="blog-img ratio">
+                    <img src="jewelry-blog-7_923918ed-d386-45c3-85c2-ff31e2c4cdc5.webp" alt="jewelry blog">
+                    <span class="icon">
+                      <i class="ri-arrow-right-line"></i>
+                    </span>
+                    ::after
+                  </a>
+                  <span class="date-time">
+                    <span class="date">18,</span>
+                    
+                    <span class="time">Mar</span>
+                    <span class="year">2025</span>
+                    <span>By Anndrew johns</span>
+                  </span>
+                  <div class="blog-post-content">
+                    <div class="title-block">
+                      <a href="#" class="blog-title">Jewels as unique as...</a>
+                      <p class="mr-0 blog-desc">
+                        "As part of our mission create space foe women to express their sensually without shame fear or the patriarchal gaze ..."
+                      </p>
+                      <a href="#" class="btn-style read-more">Read more</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
               
             </div>
           </div>
+       
        </div>
       </section>
     </div>  
+    <script type="text/javascript">
+      var swiper = new Swiper(".blog-slider", {
+        autoplay: {
+          delay: 5000,
+          disableOnInteraction: false,
+          pauseOnMouseEnter: true,
+        },
+        speed: 1000,
+        breakpoints: {
+          0: {
+            slidesPerView: 1,
+            spaceBetween: 12,
+          },
+          320: {
+            slidesPerView: 1,
+            spaceBetween: 12,
+          },
+           360: {
+            slidesPerView: 1,
+            spaceBetween: 12,
+          },
+          540: {
+            slidesPerView: 2,
+            spaceBetween: 12,
+          },
+          640: {
+            slidesPerView: 2,
+            spaceBetween: 12,
+          },
+          768: {
+            slidesPerView: 2,
+            spaceBetween: 30,
+          },
+          1024: {
+            slidesPerView: 3, 
+            spaceBetween: 30,
+          },
+          1199: {
+            slidesPerView: 3,
+           aceBetween: 30,
+          },
+          1499: {
+            slidesPerView: 3,
+            spaceBetween: 30,
+          },
+        },
+      });
+    </script>
     <div class="shopify-section-template">
       <section class="reels-slider">
         <div class="container">
