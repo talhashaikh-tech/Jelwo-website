@@ -2401,6 +2401,7 @@
     </div>  
     <script type="text/javascript">
       var swiper = new Swiper(".blog-slider", {
+      spaceBetween: 30,
         autoplay: {
           delay: 5000,
           disableOnInteraction: false,
@@ -2457,9 +2458,9 @@
                   <h2 class="mr-0">Watch & shop reels</h2>
                 </div>
               </div>
-              <div class="swiper">
-                <div class="swiper-wrapper">
-                  <div class="swiper-slide">
+              <div class="swiper reel-slider">
+                <div class="swiper-wrapper" id="swiper-wrapper-7109b47c01108d5de10">
+                  <div class="swiper-slide swiper-slide-active">
                     <div class="reel-video">
                       <video playsinline="true" autoplay="autoplay" loop="loop" muted="muted">
                         <source src="https://jelwo.myshopify.com/cdn/shop/videos/c/vp/accac3e666ff4e5c9314443e6438ea3a/accac3e666ff4e5c9314443e6438ea3a.HD-1080p-4.8Mbps-44581059.mp4?v=0" type="video/mp4">
@@ -2498,8 +2499,7 @@
                       </div>
                     </div>
                   </div>
-                  <!-- second reel -->
-                   <div class="swiper-slide">
+                   <div class="swiper-slide swiper-slide-next">
                     <div class="reel-video">
                       <video playsinline="true" autoplay="autoplay" loop="loop" muted="muted">
                         <source src="//jelwo.myshopify.com/cdn/shop/videos/c/vp/72e5b0f02511443c8a62a81b9024ddb9/72e5b0f02511443c8a62a81b9024ddb9.HD-1080p-3.3Mbps-44622574.mp4?v=0">
@@ -2655,15 +2655,59 @@
                       </div>
                     </div>
                   </div>
+                                    <div class="swiper-slide">
+                    <div class="reel-video">
+                      <video playsinline="true" autoplay="autoplay" loop="loop" muted="muted">
+                        <source src="//jelwo.myshopify.com/cdn/shop/videos/c/vp/ba3a4b4a570f4749a2bf30fd1aa1b96d/ba3a4b4a570f4749a2bf30fd1aa1b96d.HD-1080p-4.8Mbps-44622575.mp4?v=0">
+                        <img src="//jelwo.myshopify.com/cdn/shop/files/preview_images/ba3a4b4a570f4749a2bf30fd1aa1b96d.thumbnail.0000000000_small.jpg?v=1742618635">
+                      </video>
+                      <div class="single-product">
+                        <div class="product-grid-list">
+                          <div class="single-product-wrap">
+                            <div class="product-image1">
+                              <a class="pro-img ratio">
+                                <div class="img1">
+                                  <!-- <img src="jewelry-product-56.jpg" alt="reel image">
+                                </div>
+                                <div class="img2">
+                                  <img src="jewelry-product-57.webp" alt="reel image"> -->
+                                </div>
+                              </a>
+                            </div>
+                            <div class="product-content">
+                              <h6>
+                                <a href="#" title="Chic diamond ring">Flower pendant</a>
+                              </h6>
+                              <div class="price-box">
+                                <span class="new-price">RS. 22.00</span>
+                                <span class="old-price">RS. 40.00</span>
+                              </div>
+                            </div>
+                            <a id="pro-add-template--188033474699401
+                            __reels_section_G8rWtx-8045136969865"class="ajax-cart-btn">
+                          <span class="cart-title">Add to cart</span>
+                        <div class="ajax-loder hidden">
+                          <span class="spinner-border"></span>
+                        </div></a>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
                 </div>
                 <div class="slider-arrow">
-                  <button class="arrow-prev" disabled>
-                    <i class="ri-arrow-left-line"></i>
+                  <button class="arrow-prev swiper-button-disabled" aria-lable="Previous slide" tabindex="-1"   aria-controls="swiper-wrapper-7109b47c01108d5de10" aria-disabled="true" disabled>
+                    <i class="ri-arrow-left-line">
+                      
+                    </i>
                   </button>
-                  <button class="arrow-next">
-                    <i class="ri-arrow-right-line"></i>
+                  <button class="arrow-next" aria-lable="Next slide" tabindex="0" aria-controls="swiper-wrapper-7109b47c01108d5de10" aria-disabled="false">
+                    <i class="ri-arrow-right-line">
+                      
+                    </i>
                   </button>
                 </div>
+                <span class="swiper-notification" aria-live="assertive" aria-atomic="true"></span>
               </div>
             </div>
           </div>
@@ -2671,6 +2715,64 @@
       </section>
     </div> 
    </main>
+       <script type="text/javascript">
+        document.addEventListener('DOMContentLoaded',  function (){
+          const swiperOptions = {
+            slidesPerView: 1,
+            spaceBetween: 20,
+            loop: false,
+            pagination: {
+              el: ".swiper-pagination .reel-slider",
+              clickable: true
+          },
+          navigation: {
+          nextEl: ".arrow-next",
+          prevEl: ".arrow-prev",
+        },
+        
+        speed: 1000,
+        breakpoints: {
+          0: {
+            slidesPerView: 1,
+            spaceBetween: 12,
+          },
+          320: {
+            slidesPerView: 1,
+            spaceBetween: 12,
+          },
+           360: {
+            slidesPerView: 2,
+            spaceBetween: 12,
+          },
+          540: {
+            slidesPerView: 2,
+            spaceBetween: 12,
+          },
+          640: {
+            slidesPerView: 3,
+            spaceBetween: 12,
+          },
+          768: {
+            slidesPerView: 3,
+            spaceBetween: 30,
+          },
+          1024: {
+            slidesPerView: 4, 
+            spaceBetween: 30,
+          },
+          1199: {
+            slidesPerView: 5,
+           aceBetween: 30,
+          },
+          1499: {
+            slidesPerView: 5,
+            spaceBetween: 30,
+          },
+        },
+      };
+      new Swiper(".reel-slider", swiperOptions);
+    })
+      </script>
    <div class="mm-fullscreen-bg"></div>
    <div class="shopify-section">
     <section class="footer">

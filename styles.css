@@ -564,7 +564,6 @@ section.slider-container .swiper-wrapper {
     height: 100%;
     z-index: 1;
     display: flex;
-    transition-property: transform;
     transition-timing-function:  initial;
     box-sizing: content-box;
 }
@@ -1187,7 +1186,6 @@ img{
     height: 100%;
     z-index: 1;
     display: flex;;
-    transition-property: "transform";
     transition-timing-function:  initial;
     box-sizing: content-box;
 }
