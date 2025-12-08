@@ -2505,12 +2505,12 @@ button.back-to-top #progress-bar {
 }
 
 @media (max-width: 600px) {
-    .footer-bottum-area ul.ft-bottum {
+    .footer-bottom-area ul.ft-bottom {
         flex-wrap: wrap;
     }
 }
 @media (max-width: 600px) {
-    .footer-bottum-area ul.ft-bottum {
+    .footer-bottom-area ul.ft-bottom {
         justify-content: center;
     }
 }
