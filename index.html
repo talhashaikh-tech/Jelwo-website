@@ -2109,7 +2109,7 @@
             spaceBetween: 12,
           },
            360: {
-            slidesPerView: 2,
+            slidesPerView: 1,
             grid: {
               rows: 1,
               fill: "row" | "column",
@@ -2791,7 +2791,7 @@
                       <i class="ri-map-pin-line"></i>
                     </span>
                     <a href class="ft-sublink">
-                      55 East 10th street, new<br> york, ny 10003,united states
+                      55 East 10th street, new york, ny 10003,united states
                     </a>
                   </li>
                   <li class="ftsublink-li">
@@ -2968,6 +2968,40 @@
                   </footer>
 
                 </div>
+                <button id="back-to-top" class="back-to-top show" aria-label="Back to Top">
+                  <span id="progress-bar" style="height: 100%;"></span>
+                  <i class="ri-arrow-up-line"></i>
+                </button>
+                <script type="text/javascript">
+  document.addEventListener('DOMContentLoaded', () => {
+      const backToTopButton = document.getElementById('back-to-top');
+      const progressBar = document.getElementById('progress-bar');
+
+      // Show or hide the button when scrolling
+      window.addEventListener('scroll', () => {
+          const scrollTop = window.scrollY;
+          const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+          const scrollPercent = (scrollTop / docHeight) * 100;
+          progressBar.style.height = scrollPercent + '%';
+
+          if (scrollTop > 300) {
+              backToTopButton.classList.add('show');
+              backToTopButton.classList.remove('hide');
+          } else {
+              backToTopButton.classList.add('hide');
+              backToTopButton.classList.remove('show');
+          }
+      });
+
+      // Scroll back to the top smoothly when the button is clicked
+      backToTopButton.addEventListener('click', () => {
+          window.scrollTo({
+              top: 0,
+              behavior: 'smooth'
+          });
+      });
+  });
+</script>
 
     <script src="script.js"></script>
 </body>
